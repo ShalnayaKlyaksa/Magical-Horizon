@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"magical_horizon:block/thaumatorium"},"facing=east":{"model":"magical_horizon:block/thaumatorium","y":90},"facing=south":{"model":"magical_horizon:block/thaumatorium","y":180},"facing=west":{"model":"magical_horizon:block/thaumatorium","y":270}}}

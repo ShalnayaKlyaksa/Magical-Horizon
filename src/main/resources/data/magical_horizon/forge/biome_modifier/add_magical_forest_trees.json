@@ -1,0 +1,6 @@
+{
+  "type":"forge:add_features",
+  "biomes":"magical_horizon:magical_forest",
+  "features":"magical_horizon:magical_forest_trees",
+  "step":"vegetal_decoration"
+}

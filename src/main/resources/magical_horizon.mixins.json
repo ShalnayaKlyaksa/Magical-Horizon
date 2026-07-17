@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.magical_horizon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "magical_horizon.refmap.json",
+  "mixins": [
+    "OverworldBiomeBuilderMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

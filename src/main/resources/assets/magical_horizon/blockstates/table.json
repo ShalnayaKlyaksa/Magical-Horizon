@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "magical_horizon:block/table" },
+    "axis=z": { "model": "magical_horizon:block/table", "y": 90 }
+  }
+}

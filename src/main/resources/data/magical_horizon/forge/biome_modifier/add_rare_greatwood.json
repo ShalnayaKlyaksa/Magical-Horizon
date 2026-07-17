@@ -1,0 +1,6 @@
+{
+  "type":"forge:add_features",
+  "biomes":"#forge:is_forest",
+  "features":"magical_horizon:greatwood_global",
+  "step":"vegetal_decoration"
+}

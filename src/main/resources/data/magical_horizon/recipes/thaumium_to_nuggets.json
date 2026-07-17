@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{ "item": "magical_horizon:thaumium_ingot" }],
+  "result": { "item": "magical_horizon:thaumium_nugget", "count": 9 }
+}

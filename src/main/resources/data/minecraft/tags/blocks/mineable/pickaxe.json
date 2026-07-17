@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "magical_horizon:cinnabar_ore",
+    "magical_horizon:infused_stone_aer",
+    "magical_horizon:infused_stone_ignis",
+    "magical_horizon:infused_stone_aqua",
+    "magical_horizon:infused_stone_terra",
+    "magical_horizon:infused_stone_ordo",
+    "magical_horizon:infused_stone_perditio",
+    "magical_horizon:amber_bearing_stone"
+  ]
+}

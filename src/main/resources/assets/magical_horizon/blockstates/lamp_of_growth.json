@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"lit":"false"},"apply":{"model":"magical_horizon:block/lamp_of_growth_off"}},{"when":{"lit":"true"},"apply":{"model":"magical_horizon:block/lamp_of_growth"}}]}

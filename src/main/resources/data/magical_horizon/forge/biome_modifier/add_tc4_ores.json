@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "magical_horizon:tc4_ores",
+  "step": "underground_ores"
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "magical_horizon:research_table",
+    "magical_horizon:greatwood_log",
+    "magical_horizon:silverwood_log",
+    "magical_horizon:silverwood_node_log",
+    "magical_horizon:greatwood_planks",
+    "magical_horizon:silverwood_planks"
+  ]
+}

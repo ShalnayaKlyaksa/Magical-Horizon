@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "magical_horizon:balanced_shard" },
+  "result": "magical_horizon:salis_mundus",
+  "experience": 1.0,
+  "cookingtime": 200
+}

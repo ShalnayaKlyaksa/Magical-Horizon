@@ -1,0 +1,8 @@
+{
+  "type": "magical_horizon:big_magic_tree",
+  "config": {
+    "worldgen": true,
+    "min_height": 11,
+    "random_height": 12
+  }
+}

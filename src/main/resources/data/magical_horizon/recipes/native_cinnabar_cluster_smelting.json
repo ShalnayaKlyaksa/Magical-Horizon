@@ -1,0 +1,8 @@
+{
+  "type": "magical_horizon:cluster_smelting",
+  "category": "misc",
+  "ingredient": { "item": "magical_horizon:native_cinnabar_cluster" },
+  "result": { "item": "magical_horizon:quicksilver", "count": 2 },
+  "experience": 1.0,
+  "cookingtime": 200
+}

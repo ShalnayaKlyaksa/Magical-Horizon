@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,part=left":  { "model": "magical_horizon:block/research_table" },
+    "facing=east,part=left":   { "model": "magical_horizon:block/research_table", "y": 90 },
+    "facing=south,part=left":  { "model": "magical_horizon:block/research_table", "y": 180 },
+    "facing=west,part=left":   { "model": "magical_horizon:block/research_table", "y": 270 },
+    "facing=north,part=right": { "model": "magical_horizon:block/research_table_right" },
+    "facing=east,part=right":  { "model": "magical_horizon:block/research_table_right", "y": 90 },
+    "facing=south,part=right": { "model": "magical_horizon:block/research_table_right", "y": 180 },
+    "facing=west,part=right":  { "model": "magical_horizon:block/research_table_right", "y": 270 }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "magical_horizon:cluster_smelting",
+  "category": "misc",
+  "ingredient": { "item": "magical_horizon:native_copper_cluster" },
+  "result": { "item": "minecraft:copper_ingot", "count": 2 },
+  "experience": 1.0,
+  "cookingtime": 200
+}

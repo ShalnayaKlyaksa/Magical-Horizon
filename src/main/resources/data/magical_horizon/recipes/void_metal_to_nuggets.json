@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{ "item": "magical_horizon:void_metal_ingot" }],
+  "result": { "item": "magical_horizon:void_nugget", "count": 9 }
+}

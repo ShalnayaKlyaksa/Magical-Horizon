@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cross","textures":{"cross":"magical_horizon:block/crystal","particle":"magical_horizon:block/crystal"},"render_type":"cutout"}

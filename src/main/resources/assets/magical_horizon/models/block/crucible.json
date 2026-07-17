@@ -1,0 +1,11 @@
+{
+  "render_type":"cutout",
+  "textures":{"rim":"magical_horizon:block/crucible1","bottom":"magical_horizon:block/crucible2","side":"magical_horizon:block/crucible3","top":"magical_horizon:block/crucible4","inner":"magical_horizon:block/crucible5","inside_bottom":"magical_horizon:block/crucible6","particle":"magical_horizon:block/crucible3"},
+  "elements":[
+    {"from":[0,0,0],"to":[16,4,16],"faces":{"down":{"texture":"#bottom"},"up":{"texture":"#inside_bottom"},"north":{"texture":"#side"},"south":{"texture":"#side"},"west":{"texture":"#side"},"east":{"texture":"#side"}}},
+    {"from":[0,4,0],"to":[3,16,16],"faces":{"up":{"texture":"#top"},"north":{"texture":"#side"},"south":{"texture":"#side"},"west":{"texture":"#side"},"east":{"texture":"#inner"}}},
+    {"from":[13,4,0],"to":[16,16,16],"faces":{"up":{"texture":"#top"},"north":{"texture":"#side"},"south":{"texture":"#side"},"west":{"texture":"#inner"},"east":{"texture":"#side"}}},
+    {"from":[3,4,0],"to":[13,16,3],"faces":{"up":{"texture":"#top"},"north":{"texture":"#side"},"south":{"texture":"#inner"}}},
+    {"from":[3,4,13],"to":[13,16,16],"faces":{"up":{"texture":"#top"},"north":{"texture":"#inner"},"south":{"texture":"#side"}}}
+  ]
+}

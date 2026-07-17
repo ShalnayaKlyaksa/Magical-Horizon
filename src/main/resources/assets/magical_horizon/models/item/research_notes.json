@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "magical_horizon:item/researchnotes",
+    "layer1": "magical_horizon:item/researchnotesoverlay"
+  },
+  "overrides": [
+    { "predicate": { "magical_horizon:complete": 1.0 }, "model": "magical_horizon:item/research_notes_discovery" }
+  ]
+}

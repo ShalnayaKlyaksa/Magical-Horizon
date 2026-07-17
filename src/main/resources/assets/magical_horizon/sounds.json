@@ -1,0 +1,41 @@
+{
+  "cameraticks": {
+    "sounds": ["magical_horizon:cameraticks"]
+  },
+  "cameraclack": {
+    "sounds": [
+      "magical_horizon:cameraclack1",
+      "magical_horizon:cameraclack2",
+      "magical_horizon:cameraclack3"
+    ]
+  },
+  "page": {
+    "sounds": ["magical_horizon:page1", "magical_horizon:page2"]
+  },
+  "learn": {
+    "sounds": ["magical_horizon:learn"]
+  },
+  "hhoff": {
+    "sounds": ["magical_horizon:hhoff"]
+  },
+  "hhon": {
+    "sounds": ["magical_horizon:hhon"]
+  },
+  "write": {
+    "sounds": ["magical_horizon:write1", "magical_horizon:write2"]
+  },
+  "erase": {
+    "sounds": ["magical_horizon:erase"]
+  },
+  "key": {
+    "sounds": ["magical_horizon:key"]
+  },
+  "bubble": {
+    "sounds": [
+      "magical_horizon:bubble1",
+      "magical_horizon:bubble2",
+      "magical_horizon:bubble3",
+      "magical_horizon:bubble4"
+    ]
+  }
+}

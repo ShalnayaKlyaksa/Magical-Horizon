@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"magical_horizon:block/alembic"},"facing=east":{"model":"magical_horizon:block/alembic","y":90},"facing=south":{"model":"magical_horizon:block/alembic","y":180},"facing=west":{"model":"magical_horizon:block/alembic","y":270}}}

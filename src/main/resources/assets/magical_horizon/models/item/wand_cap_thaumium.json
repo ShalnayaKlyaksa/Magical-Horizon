@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "magical_horizon:item/wand_cap_thaumium"
+                 },
+    "parent":  "minecraft:item/generated"
+}

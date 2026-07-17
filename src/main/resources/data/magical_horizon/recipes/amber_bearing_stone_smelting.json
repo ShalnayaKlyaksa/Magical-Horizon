@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "magical_horizon:amber_bearing_stone" },
+  "result": "magical_horizon:amber",
+  "experience": 1.0,
+  "cookingtime": 200
+}

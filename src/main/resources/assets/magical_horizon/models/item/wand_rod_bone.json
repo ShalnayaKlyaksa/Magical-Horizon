@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "magical_horizon:item/wand_rod_bone"
+                 },
+    "parent":  "minecraft:item/generated"
+}

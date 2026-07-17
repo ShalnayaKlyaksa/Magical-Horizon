@@ -1,0 +1,3 @@
+package ru.magical_horizon.client.renderer;
+import com.mojang.blaze3d.vertex.PoseStack;import net.minecraft.client.renderer.MultiBufferSource;import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;import ru.magical_horizon.common.block.entity.EssentiaTubeBlockEntity;
+public final class EssentiaTubeRenderer implements BlockEntityRenderer<EssentiaTubeBlockEntity>{public EssentiaTubeRenderer(BlockEntityRendererProvider.Context c){}@Override public void render(EssentiaTubeBlockEntity be,float pt,PoseStack pose,MultiBufferSource buffers,int light,int overlay){if(be.carriedAspect()==null)return;EssentiaRenderHelper.cube(pose,buffers,light,be.carriedAspect(),.43f,.57f,.43f,.57f,.9f);}}

@@ -1,0 +1,6 @@
+{
+  "loader": "forge:obj",
+  "model": "magical_horizon:models/item/thaumometer.obj",
+  "flip_v": true,
+  "automatic_culling": false
+}

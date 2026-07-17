@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "magical_horizon:block/flux_gas" } }
+  ]
+}
